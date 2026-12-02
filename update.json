@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "3.6",
-  "apk": "boge-duanju-v3.6.apk",
-  "apkSize": 8156214,
-  "notes": "3.6：修复红果「每部剧只给3集/播放报解析错误」。站方 11-27 把官网详情页 vid_list 改成仅 3~5 条 v1_ 混淆串、不再下发全集真实 ID；本版检测到混淆或集数不足时自动改走站方 App 目录接口拉全量纯数字分集 ID（实测恢复 77 集全集），并修复非法分集 ID 被当官网首页解析导致的 PARSING_CONTAINER_UNSUPPORTED。方案源自社区 hongguoTV 1.0.2。其余六源与签名指纹不变，可覆盖安装。"
+  "versionCode": 34,
+  "versionName": "3.7",
+  "apk": "boge-duanju-v3.7.apk",
+  "apkSize": 8156320,
+  "notes": "3.7：修复红果「所有线路 200 空 body / 上游冷却中」无法播放。实测定位为本地三处 bug（非签名、非风控）：①3 秒空响应冷却把 V5 主路径在重试中直接拒绝，导致只剩失效的老签名兜底——改为短时退避后继续走 V5；②备用 video_tab 路径签名缺 device_brand 字段必崩——补齐；③备用域名太少——补足 4 域名。实测 V5 player/v1 主路径恢复 vl=5（完整 5 档画质）。其余六源与签名指纹不变，可覆盖安装。"
 }
